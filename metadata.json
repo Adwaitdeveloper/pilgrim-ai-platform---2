@@ -1,0 +1,6 @@
+{
+  "name": "Pilgrim AI Formulation & Catalog Intelligence Copilot",
+  "description": "Dual-Mode B2B Internal Ops Console and B2C Consumer Storefront Engine powered by a deterministic chemical conflict rule engine and Gemini 2.5 Flash.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

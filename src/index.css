@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Pilgrim Left-Sidebar Admin Dashboard Design Tokens */
+  --color-pilgrim-sidebar: #134A5E;
+  --color-pilgrim-sidebar-search: #0E3949;
+  --color-pilgrim-sidebar-active: #0B2E3C;
+  --color-pilgrim-teal: #2B6E7D;
+  --color-pilgrim-teal-hover: #1E525E;
+  --color-pilgrim-heading: #1E6B7B;
+  --color-pilgrim-lime: #9CE070;
+  --color-pilgrim-canvas: #EAECEF;
+  --color-pilgrim-surface: #FFFFFF;
+  --color-pilgrim-border: #E2E8F0;
+  --color-pilgrim-ink: #1E293B;
+  --color-pilgrim-muted: #64748B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-pilgrim-canvas);
+    color: var(--color-pilgrim-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-pilgrim-canvas);
+    color: var(--color-pilgrim-ink);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-pilgrim-teal);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
